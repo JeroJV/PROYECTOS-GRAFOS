@@ -1,0 +1,21 @@
+=== REPORTE DEL VIAJE ===
+
+Energía inicial: 100%
+Pasto inicial: 300 kg
+Edad inicial: 12
+
+ESTRELLAS VISITADAS (en orden):
+ - Gamma14: Pasto comido: 0 kg, Investigación consumida: 2 energía
+ - Delta5: Pasto comido: 0 kg, Investigación consumida: 3 energía
+ - Alpha53: Pasto comido: 0 kg, Investigación consumida: 3 energía
+ - Kappa11: Pasto comido: 0 kg, Investigación consumida: 1 energía
+
+VIAJES GALÁCTICOS (hipergigantes):
+ - De Alpha53 hacia Beta178
+
+=== ESTADO FINAL ===
+Energía final: 99%
+Pasto restante: 600 kg
+Edad actual: 336.0
+Tiempo de vida restante: 3231.0 años luz
+Salud: Excelente

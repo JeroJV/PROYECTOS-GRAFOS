@@ -1,0 +1,112 @@
+{
+    "constellations": [
+      {
+        "name": "Constelación del León",
+        "starts": [
+          {
+            "id": 1,
+            "label": "Leo-A1",
+            "linkedTo": [
+              { "starId": 2, "distance": 40 },
+              { "starId": 3, "distance": 60 }
+            ],
+            "radius": 0.5,
+            "timeToEat": 3,
+            "amountOfEnergy": 2,
+            "coordenates": { "x": 40, "y": 30 },
+            "hypergiant": false
+          },
+          {
+            "id": 2,
+            "label": "Leo-B2",
+            "linkedTo": [
+              { "starId": 1, "distance": 40 },
+              { "starId": 4, "distance": 70 }
+            ],
+            "radius": 0.4,
+            "timeToEat": 2,
+            "amountOfEnergy": 3,
+            "coordenates": { "x": 70, "y": 50 },
+            "hypergiant": false
+          },
+          {
+            "id": 3,
+            "label": "Puerta-Roja",
+            "linkedTo": [
+              { "starId": 1, "distance": 60 },
+              { "starId": 8, "distance": 20 }
+            ],
+            "radius": 1.0,
+            "timeToEat": 4,
+            "amountOfEnergy": 4,
+            "coordenates": { "x": 55, "y": 45 },
+            "hypergiant": false
+          },
+          {
+            "id": 4,
+            "label": "Leo-Gigante",
+            "linkedTo": [
+              { "starId": 2, "distance": 70 },
+              { "starId": 5, "distance": 90 }
+            ],
+            "radius": 1.2,
+            "timeToEat": 5,
+            "amountOfEnergy": 6,
+            "coordenates": { "x": 100, "y": 60 },
+            "hypergiant": true
+          }
+        ]
+      },
+      {
+        "name": "Constelación del Cisne",
+        "starts": [
+          {
+            "id": 8,
+            "label": "Puerta-Roja",
+            "linkedTo": [
+              { "starId": 3, "distance": 20 },
+              { "starId": 9, "distance": 40 },
+              { "starId": 10, "distance": 80 }
+            ],
+            "radius": 1.0,
+            "timeToEat": 4,
+            "amountOfEnergy": 4,
+            "coordenates": { "x": 55, "y": 45 },
+            "hypergiant": false
+          },
+          {
+            "id": 9,
+            "label": "Cisne-X1",
+            "linkedTo": [
+              { "starId": 8, "distance": 40 },
+              { "starId": 10, "distance": 50 }
+            ],
+            "radius": 0.6,
+            "timeToEat": 2,
+            "amountOfEnergy": 2,
+            "coordenates": { "x": 130, "y": 90 },
+            "hypergiant": false
+          },
+          {
+            "id": 10,
+            "label": "Cisne-Hiper",
+            "linkedTo": [
+              { "starId": 9, "distance": 50 }
+            ],
+            "radius": 1.5,
+            "timeToEat": 3,
+            "amountOfEnergy": 8,
+            "coordenates": { "x": 180, "y": 100 },
+            "hypergiant": true
+          }
+        ]
+      }
+    ],
+    "burroenergiaInicial": 60,
+    "estadoSalud": "Buena",
+    "pasto": 40,
+    "number": 321,
+    "startAge": 10,
+    "deathAge": 200
+  }
+  
